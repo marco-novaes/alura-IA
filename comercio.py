@@ -1,4 +1,4 @@
-macas = input("Quantas maçãs forma vendidas?")
+macas = input("Quantas maçãs foram vendidas?")
 bananas = input("Quantas bananas foram vendidas?")
 if macas > bananas:
     print("Foram vendidas mais maçãs do que bananas.")
